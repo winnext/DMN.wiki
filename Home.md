@@ -10,4 +10,4 @@
 # DMN
 
 - **[Giriş](https://github.com/winnext/DMN/wiki/Giri%C5%9F)**
-- **[Visual Notation]()**
+- **[Visual Notation](https://github.com/winnext/DMN/wiki/Visual-Notation)**
