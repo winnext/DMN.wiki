@@ -1,0 +1,1 @@
+Adından da anlaşılacağı gibi İş Kuralları Motoru, iş doğrulamaları ve karar verme için önceden tanımlanmış ve özel kurallar yazmak için bir çerçevedir. İş Kuralları Motorları, DMN (Karar Modeli ve Notasyonu v 1.1) spesifikasyonuna dayalı olarak geliştirilmiştir ve kurallar için ifadeler yazmak için FEEL (Yeterince Dost İfade Dili) kullanır.
