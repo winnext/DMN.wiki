@@ -3,7 +3,7 @@
 - **[Business Rule Engine](https://github.com/winnext/DMN/wiki/Business-Rule-Engine)**
 - **[What is FEEL?]()**
 - **[What is Decision Table?]()**
-- **[Hit Policy]()**
+- **[Hit Policy](https://github.com/winnext/DMN/wiki/Hit-Policy)**
 - **[Date Time Support](https://github.com/winnext/DMN/wiki/Date-Time-Support)**
 
 
