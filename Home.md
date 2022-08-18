@@ -9,5 +9,5 @@
 
 # DMN
 
-- **[Giriş]()**
+- **[Giriş](https://github.com/winnext/DMN/wiki/Giri%C5%9F)**
 - **[Visual Notation]()**
